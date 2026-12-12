@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>TikTok OAuth Callback</title></head>
+<body style="font-family:sans-serif;max-width:680px;margin:48px auto;padding:0 20px;line-height:1.6">
+  <h1>TikTok Authorization Received</h1>
+  <pre id="code"></pre>
+  <script>document.getElementById("code").textContent = new URLSearchParams(location.search).get("code") || "No code";</script>
+</body>
+</html>
